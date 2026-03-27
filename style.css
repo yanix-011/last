@@ -1,0 +1,337 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.6;
+  color: #000000;
+  background-color: #ffffff;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Возвращаем курсор для ссылок без href */
+a {
+  cursor: pointer;
+}
+
+.glavnaya {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.verh {
+  position: relative;
+  width: 100%;
+  background-image: url('./assets/images/background.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 16px;
+  min-height: 500px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.centr {
+  max-width: 1202px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.vnutri {
+  width: 100%;
+}
+
+.shapka {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  margin-top: 16px;
+}
+
+.menyu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.logotip {
+  width: 150px;
+  height: auto;
+}
+
+.ssylki {
+  display: none;
+  gap: 32px;
+  align-items: center;
+}
+
+.knopka-menyu {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.knopka-menyu:hover {
+  text-decoration: underline;
+}
+
+.poloska {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.tekst-sverhu {
+  margin-top: 64px;
+}
+
+.zagolovok1 {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.1;
+  color: #ffffff;
+  width: 100%;
+  margin-bottom: 14px;
+  display: block;
+}
+
+.podzagolovok {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 30px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.ssylka-katalog {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.ssylka-katalog:hover {
+  opacity: 0.8;
+}
+
+.katalog-tovarov {
+  width: 100%;
+}
+
+.zagolovok2 {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: left;
+  color: #000000;
+  margin-bottom: 32px;
+}
+
+.setka {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  width: 100%;
+}
+
+.kartochka {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.blok-kartinki {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.fotka {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.korzina-ikn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.korzina-ikn:hover {
+  opacity: 1;
+}
+
+.opisanie {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 0;
+}
+
+.nazvanie {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 30px;
+  color: #000000;
+}
+
+.nazvanie a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.nazvanie a:hover {
+  text-decoration: underline;
+}
+
+.tekst-tovara {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 17px;
+  color: #888888;
+}
+
+.cena {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 30px;
+  color: #050505;
+  margin-top: 8px;
+}
+
+@media (min-width: 640px) {
+  .verh {
+    padding: 24px;
+    min-height: 600px;
+  }
+
+  .logotip {
+    width: 180px;
+  }
+
+  .zagolovok1 {
+    font-size: 48px;
+    width: 80%;
+  }
+
+  .podzagolovok {
+    font-size: 20px;
+  }
+
+  .zagolovok2 {
+    font-size: 40px;
+  }
+
+  .setka {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .blok-kartinki {
+    height: 220px;
+  }
+
+  .nazvanie {
+    font-size: 22px;
+  }
+
+  .cena {
+    font-size: 22px;
+  }
+}
+
+@media (min-width: 768px) {
+  .blok-kartinki {
+    height: 250px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .verh {
+    padding: 32px;
+    min-height: 700px;
+  }
+
+  .logotip {
+    width: 198px;
+  }
+
+  .ssylki {
+    display: flex;
+  }
+
+  .zagolovok1 {
+    font-size: 64px;
+    width: 66%;
+  }
+
+  .podzagolovok {
+    font-size: 24px;
+  }
+
+  .zagolovok2 {
+    font-size: 48px;
+  }
+
+  .setka {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+
+  .nazvanie {
+    font-size: 24px;
+  }
+
+  .cena {
+    font-size: 24px;
+  }
+  
+  .podval {
+    padding: 80px 0;
+  }
+}
+
+.podval {
+  width: 100%;
+  padding: 64px 16px;
+  background-color: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tekst-podvala {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #000000;
+  text-align: center;
+}
